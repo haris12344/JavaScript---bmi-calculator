@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR MINI TASK</title> 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="border rounded-xl p-3 border-neutral-700 w-[400px] mx-auto mt-[200px] text-center">
+        <div class="flex justify-center mt-2"><img src="https://cache.omnicalculator.com/v2/images/logos/omni-logo-horizontal.svg" class="w-[220px]"></div>
+        <h1 class="font-bold text-4xl mt-5">BMI CALCULATOR</h1>
+        <h1 id="heading" class="font-bold mt-3 text-3xl font-bold text-neutral-800">YOUR BMI IS : <span id="value"></span></h1>
+        <h2 class="text-2xl font-bold mt-2 text-neutral-600">Condition : <span id="condition"></span></h2>
+        <input id="weight" type="text" placeholder="Enter your weight (in kgs)."  class="w-full border border-neutral-500 px-3 py-2 rounded-lg mt-3 focus:outline-none focus:ring-2 focus:ring-blue-400">
+        <input id="height" type="text" placeholder="Enter your height (in cms)."  class="w-full border border-neutral-500 px-3 py-2 rounded-lg mt-3 focus:outline-none focus:ring-2 focus:ring-blue-400">
+        <button onclick="bmi()" class="bg-black text-white px-4 py-2 rounded-lg mt-3">SUBMIT</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
